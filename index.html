@@ -144,6 +144,7 @@
             color: inherit;
             display: block;
             backdrop-filter: blur(5px);
+            position: relative;
         }
         
         .song-card:hover {
@@ -151,6 +152,47 @@
             border-color: #ff6b35;
             transform: translateY(-2px);
             box-shadow: 0 8px 25px rgba(255, 107, 53, 0.2);
+        }
+        
+        .song-links {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .service-link {
+            background: rgba(255, 107, 53, 0.2);
+            border: 1px solid #ff6b35;
+            border-radius: 6px;
+            padding: 0.3rem 0.6rem;
+            font-size: 0.8rem;
+            text-decoration: none;
+            color: #ff6b35;
+            transition: all 0.2s ease;
+            font-weight: 500;
+        }
+        
+        .service-link:hover {
+            background: #ff6b35;
+            color: white;
+        }
+        
+        .copy-btn {
+            background: rgba(255, 215, 0, 0.2);
+            border: 1px solid #ffd700;
+            border-radius: 6px;
+            padding: 0.3rem 0.6rem;
+            font-size: 0.8rem;
+            color: #ffd700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-weight: 500;
+        }
+        
+        .copy-btn:hover {
+            background: #ffd700;
+            color: #1a1a2e;
         }
         
         .song-title {
@@ -232,10 +274,10 @@
             
             <div class="action-card">
                 <h3>📱 How to Use</h3>
-                <p>1. Click any song below<br>
-                2. Apple Music will open<br>
-                3. Tap "+" to add to library<br>
-                4. Add to your Pirate playlist</p>
+                <p>1. Choose your music service (🍎 Apple, 🎵 Spotify, 📺 YouTube)<br>
+                2. Click to search for the song<br>
+                3. Add to your playlist<br>
+                4. Or use 📋 Copy to get song name for Siri</p>
             </div>
         </div>
 
@@ -245,36 +287,72 @@
                 <h2>Classic Sea Shanties</h2>
             </div>
             <div class="song-grid">
-                <a href="https://music.apple.com/search?term=drunken+sailor+irish+rovers" class="song-card" target="_blank">
+                <div class="song-card">
                     <div class="song-title">Drunken Sailor</div>
                     <div class="song-artist">The Irish Rovers</div>
                     <div class="song-genre">Traditional</div>
-                </a>
-                <a href="https://music.apple.com/search?term=wellerman+nathan+evans" class="song-card" target="_blank">
+                    <div class="song-links">
+                        <a href="https://music.apple.com/search?term=drunken+sailor+irish+rovers" class="service-link" target="_blank">🍎 Apple</a>
+                        <a href="https://open.spotify.com/search/drunken%20sailor%20irish%20rovers" class="service-link" target="_blank">🎵 Spotify</a>
+                        <a href="https://www.youtube.com/results?search_query=drunken+sailor+irish+rovers" class="service-link" target="_blank">📺 YouTube</a>
+                        <button class="copy-btn" onclick="navigator.clipboard.writeText('Drunken Sailor - The Irish Rovers')">📋 Copy</button>
+                    </div>
+                </div>
+                <div class="song-card">
                     <div class="song-title">Wellerman</div>
                     <div class="song-artist">Nathan Evans</div>
                     <div class="song-genre">Sea Shanty</div>
-                </a>
-                <a href="https://music.apple.com/search?term=leave+her+johnny+longest+johns" class="song-card" target="_blank">
+                    <div class="song-links">
+                        <a href="https://music.apple.com/search?term=wellerman+nathan+evans" class="service-link" target="_blank">🍎 Apple</a>
+                        <a href="https://open.spotify.com/search/wellerman%20nathan%20evans" class="service-link" target="_blank">🎵 Spotify</a>
+                        <a href="https://www.youtube.com/results?search_query=wellerman+nathan+evans" class="service-link" target="_blank">📺 YouTube</a>
+                        <button class="copy-btn" onclick="navigator.clipboard.writeText('Wellerman - Nathan Evans')">📋 Copy</button>
+                    </div>
+                </div>
+                <div class="song-card">
                     <div class="song-title">Leave Her Johnny</div>
                     <div class="song-artist">The Longest Johns</div>
                     <div class="song-genre">Shanty</div>
-                </a>
-                <a href="https://music.apple.com/search?term=blow+the+man+down+clancy+brothers" class="song-card" target="_blank">
+                    <div class="song-links">
+                        <a href="https://music.apple.com/search?term=leave+her+johnny+longest+johns" class="service-link" target="_blank">🍎 Apple</a>
+                        <a href="https://open.spotify.com/search/leave%20her%20johnny%20longest%20johns" class="service-link" target="_blank">🎵 Spotify</a>
+                        <a href="https://www.youtube.com/results?search_query=leave+her+johnny+longest+johns" class="service-link" target="_blank">📺 YouTube</a>
+                        <button class="copy-btn" onclick="navigator.clipboard.writeText('Leave Her Johnny - The Longest Johns')">📋 Copy</button>
+                    </div>
+                </div>
+                <div class="song-card">
                     <div class="song-title">Blow the Man Down</div>
                     <div class="song-artist">The Clancy Brothers</div>
                     <div class="song-genre">Folk</div>
-                </a>
-                <a href="https://music.apple.com/search?term=spanish+ladies+longest+johns" class="song-card" target="_blank">
+                    <div class="song-links">
+                        <a href="https://music.apple.com/search?term=blow+the+man+down+clancy+brothers" class="service-link" target="_blank">🍎 Apple</a>
+                        <a href="https://open.spotify.com/search/blow%20the%20man%20down%20clancy%20brothers" class="service-link" target="_blank">🎵 Spotify</a>
+                        <a href="https://www.youtube.com/results?search_query=blow+the+man+down+clancy+brothers" class="service-link" target="_blank">📺 YouTube</a>
+                        <button class="copy-btn" onclick="navigator.clipboard.writeText('Blow the Man Down - The Clancy Brothers')">📋 Copy</button>
+                    </div>
+                </div>
+                <div class="song-card">
                     <div class="song-title">Spanish Ladies</div>
                     <div class="song-artist">The Longest Johns</div>
                     <div class="song-genre">Maritime</div>
-                </a>
-                <a href="https://music.apple.com/search?term=roll+old+chariot+david+coffin" class="song-card" target="_blank">
+                    <div class="song-links">
+                        <a href="https://music.apple.com/search?term=spanish+ladies+longest+johns" class="service-link" target="_blank">🍎 Apple</a>
+                        <a href="https://open.spotify.com/search/spanish%20ladies%20longest%20johns" class="service-link" target="_blank">🎵 Spotify</a>
+                        <a href="https://www.youtube.com/results?search_query=spanish+ladies+longest+johns" class="service-link" target="_blank">📺 YouTube</a>
+                        <button class="copy-btn" onclick="navigator.clipboard.writeText('Spanish Ladies - The Longest Johns')">📋 Copy</button>
+                    </div>
+                </div>
+                <div class="song-card">
                     <div class="song-title">Roll the Old Chariot</div>
                     <div class="song-artist">David Coffin</div>
                     <div class="song-genre">Shanty</div>
-                </a>
+                    <div class="song-links">
+                        <a href="https://music.apple.com/search?term=roll+old+chariot+david+coffin" class="service-link" target="_blank">🍎 Apple</a>
+                        <a href="https://open.spotify.com/search/roll%20old%20chariot%20david%20coffin" class="service-link" target="_blank">🎵 Spotify</a>
+                        <a href="https://www.youtube.com/results?search_query=roll+old+chariot+david+coffin" class="service-link" target="_blank">📺 YouTube</a>
+                        <button class="copy-btn" onclick="navigator.clipboard.writeText('Roll the Old Chariot - David Coffin')">📋 Copy</button>
+                    </div>
+                </div>
             </div>
         </div>
 
